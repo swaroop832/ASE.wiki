@@ -10,7 +10,7 @@ Email id: sc6f6@mail.umkc.edu
 ![](https://github.com/swaroop832/ASE/blob/master/lab%201/documentation/UML%20Chat.png)
 
 2) 3 iteration, Board Screenshot and I have Created 5 issues and closed them and Burndown chart
-![](ASE/lab 1/documentation/Screenshot (84).png)
+![](https://github.com/swaroop832/ASE/blob/master/lab%201/documentation/Screenshot%20(84).png)
 
 ![](https://github.com/swaroop832/ASE/blob/master/lab%201/documentation/Boards.png)
 
