@@ -15,6 +15,12 @@ Email id: sc6f6@mail.umkc.edu
 
 3)I have created Lab1 Wiki page for Lab Assignment
 
+![](https://github.com/swaroop832/ASE/blob/master/lab%201/documentation/Wiki%20page.png)
+
 
 
 4)I have ASE repository and I have cloned it into local machine
+
+![](https://github.com/swaroop832/ASE/blob/master/lab%201/documentation/Repository.png)
+
+![](https://github.com/swaroop832/ASE/blob/master/lab%201/documentation/Cloned%20Repository.png)
