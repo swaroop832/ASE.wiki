@@ -22,7 +22,6 @@ login page, registration, and home pages
 
 ![](https://github.com/swaroop832/ASE/blob/master/lab%202/documentation/Screenshot%20(99).png)
 
-![](https://github.com/swaroop832/ASE/blob/master/lab%202/documentation/Screenshot%20(95).png)
 
 
 
