@@ -3,15 +3,20 @@ Class id: 15
                                Lab Assignment #2
 
 Wireframes for login and registration page
+![](https://github.com/swaroop832/ASE/blob/master/lab%202/documentation/Screenshot%20(93).png)
 
-![](ASE/lab 2/documentation/Screenshot (93).png)`
-![](ASE/lab 2/documentation/Screenshot (94).png)
-
+![](https://github.com/swaroop832/ASE/blob/master/lab%202/documentation/Screenshot%20(94).png)
 login page, registration, and home pages
 
-![](ASE/lab 2/documentation/Screenshot (85).png)
+![](https://github.com/swaroop832/ASE/blob/master/lab%202/documentation/Screenshot%20(85).png)
 
-![](ASE/lab 2/documentation/Screenshot (86).png)
-![](ASE/lab 2/documentation/Screenshot (92).png)
-![](ASE/lab 2/documentation/Screenshot (90).png)
-![](ASE/lab 2/documentation/Screenshot (91).png)
+![](https://github.com/swaroop832/ASE/blob/master/lab%202/documentation/Screenshot%20(88).png)
+
+![](https://github.com/swaroop832/ASE/blob/master/lab%202/documentation/Screenshot%20(86).png)
+
+![](https://github.com/swaroop832/ASE/blob/master/lab%202/documentation/Screenshot%20(87).png)
+
+![](https://github.com/swaroop832/ASE/blob/master/lab%202/documentation/Screenshot%20(92).png)
+
+![](https://github.com/swaroop832/ASE/blob/master/lab%202/documentation/Screenshot%20(91).png)
+
