@@ -4,7 +4,7 @@ Class id: 15
 
 Wireframes for login and registration page
 
-`![](ASE/lab 2/documentation/Screenshot (93).png)`
+![](ASE/lab 2/documentation/Screenshot (93).png)`
 ![](ASE/lab 2/documentation/Screenshot (94).png)
 
 login page, registration, and home pages
