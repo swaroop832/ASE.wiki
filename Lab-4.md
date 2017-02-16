@@ -19,5 +19,13 @@ Class id:15
 
 ![](https://github.com/swaroop832/ASE/blob/master/lab%204/documentation/Screenshot%20(113).png)
 
+5)after signing in, used google knowledge graph search API
+
+![](https://github.com/swaroop832/ASE/blob/master/lab%204/documentation/Screenshot%20(114).png)
+
+6)searching google to know the details of it
+
+![](https://github.com/swaroop832/ASE/blob/master/lab%204/documentation/Screenshot%20(115).png)
+
 
 
