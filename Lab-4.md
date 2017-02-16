@@ -25,7 +25,11 @@ Class id:15
 
 6)searching google to know the details of it
 
-![](https://github.com/swaroop832/ASE/blob/master/lab%204/documentation/Screenshot%20(115).png)
+![](https://github.com/swaroop832/ASE/blob/master/lab%204/documentation/Screenshot%20(117).png)
+
+![](https://github.com/swaroop832/ASE/blob/master/lab%204/documentation/Screenshot%20(118).png)
+
+![](https://github.com/swaroop832/ASE/blob/master/lab%204/documentation/Screenshot%20(118).png)
 
 
 
