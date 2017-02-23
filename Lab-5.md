@@ -6,6 +6,7 @@ class id: 15
 1) Registration Page
 
 ![](https://github.com/swaroop832/ASE/blob/master/lab%205/documentation/Screenshot_2017-02-22-18-11-37.png)
+![](https://github.com/swaroop832/ASE/blob/master/lab%205/documentation/Screenshot_2017-02-22-18-11-51.png)
 
 2)take photo by using device camera
 
