@@ -1,0 +1,19 @@
+Name: Swaroop Chitiprolu
+
+Class id:15
+
+       
+                              Lab Assignment #6
+
+1)developed a basic wear application which uses google knowledge search graph API
+
+![](https://github.com/swaroop832/ASE/blob/master/lab%206/documentation/Screenshot_1488425426.png)
+
+![](https://github.com/swaroop832/ASE/blob/master/lab%206/documentation/Screenshot_1488425434.png)
+
+![](https://github.com/swaroop832/ASE/blob/master/lab%206/documentation/Screenshot_1488425438.png)
+
+![](https://github.com/swaroop832/ASE/blob/master/lab%206/documentation/Screenshot_1488425462.png)
+
+
+
