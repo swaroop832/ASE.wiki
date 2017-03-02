@@ -1,4 +1,4 @@
-![](https://github.com/swaroop832/ASE/blob/master/lab%206/documentation/Screenshot_1488425475.png)Name: Swaroop Chitiprolu
+Name: Swaroop Chitiprolu
 
 Class id:15
 
@@ -14,6 +14,8 @@ Class id:15
 ![](https://github.com/swaroop832/ASE/blob/master/lab%206/documentation/Screenshot_1488425438.png)
 
 ![](https://github.com/swaroop832/ASE/blob/master/lab%206/documentation/Screenshot_1488425462.png)
+
+![](https://github.com/swaroop832/ASE/blob/master/lab%206/documentation/Screenshot_1488425475.png)
 
 
 
