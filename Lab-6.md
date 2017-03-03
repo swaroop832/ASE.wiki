@@ -20,5 +20,12 @@ Class id:15
 ![](https://github.com/swaroop832/ASE/blob/master/lab%206/documentation/Screenshot_1488425475.png)
 
 
+2)Developed a basic VR application with spatial audio
+
+![](https://github.com/swaroop832/ASE/blob/master/lab%206/documentation/Screenshot_2017-03-02-18-13-26.png)
+
+![](https://github.com/swaroop832/ASE/blob/master/lab%206/documentation/Screenshot_2017-03-02-18-13-45.png)
+
+
 
 
