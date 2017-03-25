@@ -14,7 +14,7 @@ created another web project separately and created a home page to make API call 
 
 ![](https://github.com/swaroop832/ASE/blob/master/lab%209/New%20folder/Screenshot%20(148).png)
 
-we will be getting the details from the JSON and displaying on our screen. 
+we will be getting the details from the JSON and displaying on our screen, and also used text to speech api
 
 ![](https://github.com/swaroop832/ASE/blob/master/lab%209/New%20folder/Screenshot%20(147).png)
 
