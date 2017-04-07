@@ -5,8 +5,6 @@ Lab10 Results:Create, Update , Read and Delete Operations with Mango DB.
 
 below shown the screen shot of signup page where details get loaded into mango db
 
-below shown the screen shot of signup page where details get loaded into mango db
-
 ![](https://github.com/swaroop832/ASE/blob/master/lab%2010/documentation/Screenshot%20(157).png)
 
 after successful registration. 
