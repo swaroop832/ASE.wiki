@@ -7,9 +7,11 @@ below shown the screen shot of signup page where details get loaded into mango d
 
 below shown the screen shot of signup page where details get loaded into mango db
 
+![](https://github.com/swaroop832/ASE/blob/master/lab%2010/documentation/Screenshot%20(157).png)
+
 after successful registration. 
 
-![](https://github.com/swaroop832/ASE/blob/master/lab%2010/documentation/Screenshot%20(155).png)
+![](https://github.com/swaroop832/ASE/blob/master/lab%2010/documentation/Screenshot%20(158).png)
 
 mlab interface after registration.
 
